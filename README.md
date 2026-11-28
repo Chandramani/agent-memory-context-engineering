@@ -34,8 +34,6 @@ Scratchpad reference: [Saved to scratchpad as 'nightly-log': 42 lines, about 293
   notes: {'finding': 'Export timed out at 02:00:41 waiting for the connection'}
 ```
 
-The tool output here is made up, so the token saving shows the mechanism, not a benchmark.
-
 ## Example 2: building the context for a support reply
 
 ```
